@@ -170,8 +170,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@aws-sdk/client-ecr':
-        specifier: 3.1190.0
-        version: 3.1190.0
+        specifier: 3.1194.0
+        version: 3.1194.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.11
@@ -209,8 +209,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@aws-sdk/client-ecr@3.1190.0':
-    resolution: {integrity: sha512-KXn8oTI+O8gNtrQp+dZnLudo6aAt4HgTe8AKB2uuKTcG4vjS1cTYYHOUY8Hp8N4koBxIiTf4wylBqNrXcQTV5w==}
+  '@aws-sdk/client-ecr@3.1194.0':
+    resolution: {integrity: sha512-OJJLNgY9DKE0zwsHZcM6jkM4+VMpCzPwxyoVZDavKtaQekdoz1lza6s05VNqo1E4UWQxwuGGIdozuBbIVhfRFQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -903,7 +903,7 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@aws-sdk/client-ecr@3.1190.0':
+  '@aws-sdk/client-ecr@3.1194.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
